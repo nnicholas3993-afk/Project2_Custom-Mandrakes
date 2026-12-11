@@ -78,7 +78,7 @@ void loop() {
       lastScreamTime = currentTime;
 
       int screamTrack = random(DRY_TRACK_START, DRY_TRACK_END + 1);
-      myDFPlayer.play(screamTrack);
+      myDFPlayer.playMp3Folder(screamTrack);
 
       if (ENABLE_SERIAL_DEBUG) {
         Serial.print(">>> EVENT: Soil DRY (");
@@ -93,7 +93,7 @@ void loop() {
     isDry = false;
 
     int happyTrack = random(WET_TRACK_START, WET_TRACK_END + 1);
-    myDFPlayer.play(happyTrack);
+    myDFPlayer.playMp3Folder(happyTrack);
 
     if (ENABLE_SERIAL_DEBUG) {
       Serial.print(">>> EVENT: Soil WATERED (");
